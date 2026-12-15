@@ -1,0 +1,12 @@
+# Words this repository uses that Vale does not know, one per line.
+basenames
+canonicalized
+eslint
+markerless
+metacharacter
+multiset
+nodeids
+rstrip
+tsc
+tsconfig
+unpasteable
